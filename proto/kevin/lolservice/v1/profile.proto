@@ -4,7 +4,6 @@ package kevin.lolservice.v1;
 
 import "google/protobuf/duration.proto";
 import "google/protobuf/timestamp.proto";
-import "kevin/lolservice/v1/rank.proto";
 
 // ProfileService provides player profiles and match history.
 service ProfileService {
@@ -220,6 +219,13 @@ message MatchHistory {
   int32 vision_score = 29;
   int32 control_wards_bought = 30;
   Rank rank = 31;
+}
+
+message Rank {
+  option deprecated = true;
+  string tier = 1;
+  string rank = 2;
+  int32 league_points = 3;
 }
 
 message RankHistory {

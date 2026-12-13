@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package kevin.lolservice.v1;
 
-message Rank {
+message Rank2 {
   string tier = 1;
   string rank = 2;
   int32 league_points = 3;
