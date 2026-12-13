@@ -6,7 +6,7 @@ import (
 
 	"uuid"
 
-	"github.com/rank1zen/kevin/internal/store"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/store"
 )
 
 // Store provides only the needed methods from internal/store. It is used for mocking.

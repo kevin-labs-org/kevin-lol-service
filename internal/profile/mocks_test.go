@@ -9,8 +9,8 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/rank1zen/kevin/internal/riot"
-	"github.com/rank1zen/kevin/internal/store"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/riot"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/store"
 	mock "github.com/stretchr/testify/mock"
 )
 

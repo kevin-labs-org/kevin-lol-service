@@ -5,7 +5,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/rank1zen/kevin/internal/store"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/store"
 )
 
 type RefreshProfileRequest struct {

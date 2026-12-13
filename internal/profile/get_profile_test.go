@@ -4,9 +4,9 @@ import (
 	"testing"
 
 	"github.com/jackc/pgx/v5"
-	"github.com/rank1zen/kevin/internal/profile"
-	"github.com/rank1zen/kevin/internal/riot"
-	"github.com/rank1zen/kevin/internal/store"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/profile"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/riot"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/store"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 )

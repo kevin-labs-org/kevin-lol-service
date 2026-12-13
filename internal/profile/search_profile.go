@@ -3,7 +3,7 @@ package profile
 import (
 	"context"
 
-	"github.com/rank1zen/kevin/internal/store"
+	"github.com/kevin-labs-org/kevin-lol-service/internal/store"
 )
 
 type SearchProfileRequest struct {

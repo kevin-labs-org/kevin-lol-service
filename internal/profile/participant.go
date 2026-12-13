@@ -1,6 +1,6 @@
 package profile
 
-import "github.com/rank1zen/kevin/internal/store"
+import "github.com/kevin-labs-org/kevin-lol-service/internal/store"
 
 // TODO
 //SummonerItem item = 10;
