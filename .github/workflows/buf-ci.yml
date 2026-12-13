@@ -1,4 +1,4 @@
-name: Push to BSR
+name: buf-ci.yml
 
 on:
   push:
@@ -11,9 +11,7 @@ permissions:
   pull-requests: write
 
 jobs:
-  push:
-    name: Push to BSR
-
+  buf:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
