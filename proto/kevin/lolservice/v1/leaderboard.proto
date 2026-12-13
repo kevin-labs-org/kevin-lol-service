@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+package kevin.lolservice.v1;
+
+import "rank.proto";
+
+service LeaderboardService {
+  rpc GetLeaderboard(GetLeaderboardRequest) returns (GetLeaderboardResponse) {}
+}
+
+message GetLeaderboardRequest {
+  string region = 1;
+}
+
+message GetLeaderboardResponse {
+  repeated LeaderboardEntry entries = 1;
+}
+
+message LeaderboardEntry {
+  int32 leaderboard_position = 1;
+  string name = 2;
+  string tag = 3;
+  string puuid = 4;
+  Rank rank = 5;
+  string region = 6;
+}
