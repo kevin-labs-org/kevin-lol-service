@@ -179,7 +179,7 @@ func (s Handler) GetRankHistory(ctx context.Context, c *connect.Request[lolservi
 	}), nil
 }
 
-func (s Handler) GetChampionAggregate(ctx context.Context, c *connect.Request[lolservicev1.GetChampionAggregateRequest]) (*connect.Response[lolservicev1.GetChampionAggregateResponse], error) {
+func (s Handler) GetChampionAggregate(ctx context.Context, _ *connect.Request[lolservicev1.GetChampionAggregateRequest]) (*connect.Response[lolservicev1.GetChampionAggregateResponse], error) {
 	_, err := s.service.GetChampionAggregate(ctx, GetChampionAggregateRequest{
 		Region:  "",
 		MatchID: "",
