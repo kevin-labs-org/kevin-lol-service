@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package kevin.lolservice.v1;
 
-import "rank.proto";
+import "kevin/lolservice/v1/rank.proto";
 
 service LeaderboardService {
   rpc GetLeaderboard(GetLeaderboardRequest) returns (GetLeaderboardResponse) {}

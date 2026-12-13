@@ -4,7 +4,7 @@ package kevin.lolservice.v1;
 
 import "google/protobuf/duration.proto";
 import "google/protobuf/timestamp.proto";
-import "rank.proto";
+import "kevin/lolservice/v1/rank.proto";
 
 // ProfileService provides player profiles and match history.
 service ProfileService {
